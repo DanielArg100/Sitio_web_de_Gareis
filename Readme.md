@@ -2,6 +2,7 @@
 - Docente: Gareis Pablo
 - Curso: 6°3
 - Grupo de Taller: 6.8
+- Alumno: Daniel Alessandro Cafferata
 
 ## Arquitectura
 - HTML5
